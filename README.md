@@ -1,0 +1,55 @@
+# AI Agent Engineering — 7-Day Self-Study
+
+A practical learning journey for experienced software engineers who want to move from using AI coding tools to designing, evaluating, and improving reliable agent systems.
+
+這是一套以架構決策、實作練習與工程取捨為主的七天自學課程。使用 JavaScript / TypeScript、Node.js、既有 CLI 與 AI coding tools；先以 mock LLM 練習，不要求購買付費課程或額外 API 額度。
+
+## Learning goals
+
+- Distinguish deterministic automation, LLM workflows, single agents, and multi-agent systems.
+- Decide how tools, context, skills, retrieval, and memory should be organized.
+- Choose orchestration patterns based on task complexity, risk, reliability, latency, and cost.
+- Bound autonomous behavior with deterministic guardrails.
+- Build repeatable evaluations and turn failures into regression cases.
+- Apply the lessons to a personal engineering automation workflow.
+
+## Resources
+
+- [Practical AI Agent Workflows — Master.dev](https://master.dev/courses/ai-agent-workflows/) — Sabrina Goldfarb, GitHub Copilot team
+- [Course slides (PDF)](https://cdn.master.dev/assets/courses/2026-10-23-ai-agent-workflows/ai-agent-workflows-slides.pdf)
+- [Course example workflows (GitHub)](https://github.com/sgoldfarb2-fem/practical-ai-agents-code-exercise)
+
+The reference repository contains 13 standalone JavaScript examples (5 workflows, 2 single-agent examples, 6 multi-agent examples) with scripted/mock LLM responses. They are useful for understanding control flow without an API key; they are not production agent implementations.
+
+This is an independent, AI-assisted self-study plan and original learning notes, not an official Master.dev course or a reproduction of paid lessons. The linked slides and example code remain with their respective owners.
+
+## Curriculum & progress
+
+**1/7 lessons complete (14%) — Day 1 discussion completed; homework pending.**  
+Target pace: 7 study sessions, approximately 5 hours total (self-paced).
+
+| Day | Topic | Time | Practical exercise | Status |
+|---|---|---:|---|---|
+| 1 | [Agent Architecture Fundamentals](lessons/day-01-agent-architecture.md) | 35 min | Identify where code, workflows, and agents should own the control flow. | ✅ Completed |
+| 2 | Context Engineering & Memory | 45 min | Design on-demand context loading, tools, skills, retrieval and knowledge storage. | ⏳ Next |
+| 3 | LLM-Powered Workflows | 40 min | Build a low-cost issue classification and routing workflow. | Not started |
+| 4 | Single-Agent Systems | 40 min | Implement a bounded TypeScript agent loop with mock tools and failure cases. | Not started |
+| 5 | Multi-Agent Architecture | 45 min | Compare sequential, parallel, supervisor, dispatcher, and peer-to-peer patterns; define handoff contracts. | Not started |
+| 6 | Agent Evaluation & Reliability | 45 min | Build an initial evaluation suite from real failure patterns; measure success, latency and cost. | Not started |
+| 7 | Capstone: Architecture Review | 50 min | Produce an incremental architecture improvement plan and validate the trade-offs. | Not started |
+
+See [study log](PROGRESS.md) for lesson outcomes, exercises, and next steps.
+
+## How we study
+
+1. Discuss core concepts and compare architectures.
+2. Read a small relevant code example or design an original TypeScript example.
+3. Apply the concept to a generic engineering automation case.
+4. Answer scenario-based questions before reviewing trade-offs.
+5. Complete a small exercise and record what was learned.
+
+Each lesson should distinguish what is established from what is a design preference. Keep experiments small and use mocks before invoking real models.
+
+## Capstone
+
+Design a maintainable issue-to-PR pipeline with risk-based routing, deterministic checks, bounded agent autonomy, evidence-based review, and a feedback loop from failures into evaluation cases. Prefer the simplest architecture that meets the requirements; add complexity only when measured benefits justify it.
