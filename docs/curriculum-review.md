@@ -4,7 +4,7 @@ Review date: 2026-12-31. The linked [reference slides](https://cdn.master.dev/as
 
 ## Decision
 
-Keep the seven-session, roughly five-hour baseline. The course already covers the major architectural categories. Refine the practical exercises and acceptance criteria rather than adding another day. Optional deeper work can continue after the course. Day 1 remains complete, with homework pending.
+Keep the seven-session, roughly five-hour baseline. The course already covers the major architectural categories. Refine the practical exercises and acceptance criteria rather than adding another day. Optional deeper work can continue after the course. At the time of review, Day 1 discussion was complete with homework pending. The subsequent applied design exercise is now complete; see [PROGRESS.md](../PROGRESS.md) for current status.
 
 ## Gaps and planned improvements
 
