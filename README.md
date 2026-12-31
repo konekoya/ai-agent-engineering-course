@@ -25,7 +25,7 @@ This is an independent, AI-assisted self-study plan and original learning notes,
 
 ## Curriculum & progress
 
-**1/7 lessons complete (14%) — Day 1 discussion completed; homework pending.**  
+**1/7 lessons complete (14%) — Day 1 discussion and applied design exercise completed; Day 2 is next.**  
 Target pace: 7 study sessions, approximately 5 hours total (self-paced).
 
 | Day | Topic | Time | Practical exercise | Status |
@@ -39,6 +39,14 @@ Target pace: 7 study sessions, approximately 5 hours total (self-paced).
 | 7 | Capstone: Architecture Review | 50 min | Compare a baseline against an improved architecture; document measurements, risks and an incremental plan. | Not started |
 
 See [study log](PROGRESS.md) for lesson outcomes, exercises, and next steps, and [curriculum review](docs/curriculum-review.md) for detailed acceptance checks.
+
+## Resume in a new chat
+
+Ask an AI tutor to read this repository's latest README, [AGENTS.md](AGENTS.md), [PROGRESS.md](PROGRESS.md), the previous lesson, and the [curriculum review](docs/curriculum-review.md). Continue at the next unfinished day. A fresh conversation is enough; no previous chat transcript is required.
+
+Example prompt:
+
+> 請讀取 https://github.com/konekoya/ai-agent-engineering-course 最新版本，依照 AGENTS.md、PROGRESS.md 與課程規劃，當我的老師，接續下一堂。用繁體中文、白話、實際工程情境，一次問一題並跟我討論。課程完成後更新 repo 的筆記和進度。
 
 ## How we study
 
