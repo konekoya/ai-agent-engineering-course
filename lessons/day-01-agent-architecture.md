@@ -108,9 +108,28 @@ Compare candidates using context size, reliability, latency, execution cost, and
 - Fix failed checks: selected autonomous retry behavior. Discussion introduced deterministic limits around model flexibility.
 - Multiple review concerns: selected risk-based adaptive routing. A plan should account for classification errors and validate each result.
 
-## Homework (pending)
+## Applied architecture discussion (completed)
 
-Find one real AI-assisted engineering task where a deterministic script or fixed workflow could achieve the same quality with lower cost or complexity. Describe the inputs, decision points, failure behavior, and how to measure equivalence. Do not publish private repository identifiers, internal code, credentials, or confidential data.
+The learner applied the decision rule to a real personal engineering automation system. The examples below are generalized for this public repository; no private code or identifiers are included.
+
+| Scenario | Learner's choice | Takeaway |
+|---|---|---|
+| Scheduled issue-to-PR automation | B — script + agent | Filter known conditions with code; use a model for semantic assessment and planning; validate authorization before dispatch or side effects. |
+| Model selection | B — label-based script routing | A reliable, current task classification can support deterministic routing. If it is missing or uncertain, use an assessment step; validate the selected model, budget, and policy outside that model. Risk and complexity are separate. |
+| Worker discovers unexpected complexity | C — report findings, reassess, and hand off | Escalation preserves evidence and prior work. Reassess the cause of the blocker before switching models; elapsed time can trigger review, not necessarily an upgrade. |
+| A coordinator consumes more tokens than all workers combined | Investigate whether the coordinator is doing work outside its role before changing collaboration | Measure actual costs and useful outcomes; look for duplicate analysis, oversized context, frequent polling and redundant work. High coordinator consumption alone does not establish inefficiency. |
+
+## Homework (completed through design discussion)
+
+A useful candidate is machine-readable validation output from an existing deterministic test runner, rather than making a model interpret human-oriented text to infer whether a gate completed. A separate candidate is waiting for worker completion using a deterministic monitor rather than repeated LLM status questions.
+
+- **Inputs:** requested check scope, executed checks, result statuses, skipped/unavailable checks and observed worker events.
+- **Decision boundary:** code reports facts and gate states (for example, passed, failed or incomplete); an agent diagnoses ambiguous failures and recommends the next action. Keep existing human-readable output and explicitly preserve relevant scope and authorization.
+- **Failure behavior:** never treat an incomplete required gate as a full pass; distinguish a failed check from unavailable infrastructure. A monitor surfaces completion, timeout, missing evidence, or a request for attention. An owner retains approval where policy requires it; do not bypass approval for unattended runs.
+- **Proposed equivalence check:** compare the old and proposed workflow using synthetic passing, failing, skipped, and incomplete runs; verify identical intended gate decisions and no unauthorized action, then compare coordinator calls, tokens, latency and completion quality. Use observed outcomes, not assumed savings.
+
+The design exercise is complete; implementation, benchmarking, and any changes to the real automation repository are optional follow-ups and were not performed. Measure, analyze, optimize, then evaluate before claiming a benefit.
+
 
 ## References
 
