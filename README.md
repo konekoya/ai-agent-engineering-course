@@ -21,6 +21,8 @@ A practical learning journey for experienced software engineers who want to move
 
 The reference repository contains 13 standalone JavaScript examples (5 workflows, 2 single-agent examples, 6 multi-agent examples) with scripted/mock LLM responses. They are useful for understanding control flow without an API key; they are not production agent implementations.
 
+Full slide review: [curriculum review and learning gaps](docs/curriculum-review.md) — all 66 pages reviewed; the seven-day plan has been refined.
+
 This is an independent, AI-assisted self-study plan and original learning notes, not an official Master.dev course or a reproduction of paid lessons. The linked slides and example code remain with their respective owners.
 
 ## Curriculum & progress
@@ -31,14 +33,14 @@ Target pace: 7 study sessions, approximately 5 hours total (self-paced).
 | Day | Topic | Time | Practical exercise | Status |
 |---|---|---:|---|---|
 | 1 | [Agent Architecture Fundamentals](lessons/day-01-agent-architecture.md) | 35 min | Identify where code, workflows, and agents should own the control flow. | ✅ Completed |
-| 2 | Context Engineering & Memory | 45 min | Design on-demand context loading, tools, skills, retrieval and knowledge storage. | ⏳ Next |
-| 3 | LLM-Powered Workflows | 40 min | Build a low-cost issue classification and routing workflow. | Not started |
-| 4 | Single-Agent Systems | 40 min | Implement a bounded TypeScript agent loop with mock tools and failure cases. | Not started |
-| 5 | Multi-Agent Architecture | 45 min | Compare sequential, parallel, supervisor, dispatcher, and peer-to-peer patterns; define handoff contracts. | Not started |
-| 6 | Agent Evaluation & Reliability | 45 min | Build an initial evaluation suite from real failure patterns; measure success, latency and cost. | Not started |
-| 7 | Capstone: Architecture Review | 50 min | Produce an incremental architecture improvement plan and validate the trade-offs. | Not started |
+| 2 | Context Engineering & Memory | 45 min | Design a trusted MCP/skills/retrieval and memory strategy with a context budget. | ⏳ Next |
+| 3 | LLM-Powered Workflows | 40 min | Build a mock routing workflow with validation gates; compare parallel and evaluator/optimizer workflows. | Not started |
+| 4 | Single-Agent Systems | 40 min | Compare ReAct and plan-and-execute; implement bounded action/retry loops, failure feedback and sandbox rules. | Not started |
+| 5 | Multi-Agent Architecture | 45 min | Compare agent topologies including evaluator/optimizer; design typed handoffs, routing fallback and aggregation. | Not started |
+| 6 | Agent Evaluation & Reliability | 45 min | Build 5–10 starter evals from sanitized failures; repeated trials, outcome/trajectory checks, pass@k, pass^k, latency and cost. | Not started |
+| 7 | Capstone: Architecture Review | 50 min | Compare a baseline against an improved architecture; document measurements, risks and an incremental plan. | Not started |
 
-See [study log](PROGRESS.md) for lesson outcomes, exercises, and next steps.
+See [study log](PROGRESS.md) for lesson outcomes, exercises, and next steps, and [curriculum review](docs/curriculum-review.md) for detailed acceptance checks.
 
 ## How we study
 
