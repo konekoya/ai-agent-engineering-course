@@ -2,8 +2,6 @@
 
 A practical learning journey for experienced software engineers who want to move from using AI coding tools to designing, evaluating, and improving reliable agent systems.
 
-這是一套以架構決策、實作練習與工程取捨為主的七天自學課程。使用 JavaScript / TypeScript、Node.js、既有 CLI 與 AI coding tools；先以 mock LLM 練習，不要求購買付費課程或額外 API 額度。
-
 ## Learning goals
 
 - Distinguish deterministic automation, LLM workflows, single agents, and multi-agent systems.
