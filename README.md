@@ -25,14 +25,14 @@ This is an independent, AI-assisted self-study plan and original learning notes,
 
 ## Curriculum & progress
 
-**1/7 lessons complete (14%) — Day 1 discussion and applied design exercise completed; Day 2 is next.**  
+**2/7 lessons complete (29%) — Days 1–2 discussion and applied design exercises completed; Day 3 is next.**  
 Target pace: 7 study sessions, approximately 5 hours total (self-paced).
 
 | Day | Topic | Time | Practical exercise | Status |
 |---|---|---:|---|---|
 | 1 | [Agent Architecture Fundamentals](lessons/day-01-agent-architecture.md) | 35 min | Identify where code, workflows, and agents should own the control flow. | ✅ Completed |
-| 2 | Context Engineering & Memory | 45 min | Design a trusted MCP/skills/retrieval and memory strategy with a context budget. | ⏳ Next |
-| 3 | LLM-Powered Workflows | 40 min | Build a mock routing workflow with validation gates; compare parallel and evaluator/optimizer workflows. | Not started |
+| 2 | [Context Engineering & Memory](lessons/day-02-context-engineering.md) | 45 min | Design a trusted MCP/skills/retrieval and memory strategy with a context budget. | ✅ Completed |
+| 3 | LLM-Powered Workflows | 40 min | Build a mock routing workflow with validation gates; compare parallel and evaluator/optimizer workflows. | ⏳ Next |
 | 4 | Single-Agent Systems | 40 min | Compare ReAct and plan-and-execute; implement bounded action/retry loops, failure feedback and sandbox rules. | Not started |
 | 5 | Multi-Agent Architecture | 45 min | Compare agent topologies including evaluator/optimizer; design typed handoffs, routing fallback and aggregation. | Not started |
 | 6 | Agent Evaluation & Reliability | 45 min | Build 5–10 starter evals from sanitized failures; repeated trials, outcome/trajectory checks, pass@k, pass^k, latency and cost. | Not started |
